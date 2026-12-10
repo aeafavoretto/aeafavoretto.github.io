@@ -18,6 +18,23 @@ permalink: /torneios/
     <div class="torneios-lista">
 
       <div class="torneio-card">
+        <span class="torneio-data">Dezembro de 2026</span>
+
+        <h4>
+          <a href="{{ site.baseurl }}/torneios/torneio-dez-2026-1a/">1ª Copa do 4º Circuito AEA de Vôlei de Praia
+          </a>
+        </h4>
+
+        <h4>
+          <a href="{{ site.baseurl }}/torneios/torneio-dez-2026-3a/">3ª Etapa Inter-Escolar do Circuito AEA de Vôlei de Praia
+          </a>
+        </h4>
+
+        <!-- <a href="https://banlek.com/album/289f97-3-etapa-aea-sao-cralos-volei-de-praia">📸 Fotos
+        </a> -->
+      </div>
+
+      <div class="torneio-card">
         <span class="torneio-data">Outubro de 2026</span>
 
         <h4>
@@ -25,8 +42,8 @@ permalink: /torneios/
           </a>
         </h4>
 
-        <!-- <a href="https://banlek.com/album/231d2e-2-etapa-4-circuito-aea-volei-de-praia-2026">📸 Fotos
-        </a> -->
+        <a href="https://banlek.com/album/289f97-3-etapa-aea-sao-cralos-volei-de-praia">📸 Fotos
+        </a>
       </div>
 
       <div class="torneio-card">
